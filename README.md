@@ -1,4 +1,4 @@
-# Hi, I’m Atyant Jain 👋
+# Hi, I’m Atyant Jain 
 
 I build AI and data science solutions that solve real problems and help businesses make smarter decisions.
 
