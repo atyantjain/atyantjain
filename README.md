@@ -18,7 +18,7 @@ I build AI and data science solutions that solve real problems and help business
 
 - **Batch-normalization** — practical implementation and exploration of batch normalization for deep learning models.
 - **LLM experimentation** — notebook experiments in `llm.ipynb` for large language models, prompt engineering, and model analysis.
-- **Personal homepage** — `atyantjain.github.io` is the GitHub Pages repo that hosts my landing page and personal site.
+
 
 ## Featured repo
 
